@@ -1,0 +1,17 @@
+@font-face {
+    font-family: "Roboto";
+    src: url('../assets/fonts/roboto/Roboto-Regular.woff') format('woff'),
+        url('../assets/fonts/roboto/Roboto-Regular.woff2') format('woff2');
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url('../assets/fonts/roboto/Roboto-500.woff') format('woff'),
+        url('../assets/fonts/roboto/Roboto-500.woff2') format('woff2');
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
